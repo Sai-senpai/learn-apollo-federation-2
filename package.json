@@ -1,0 +1,22 @@
+{
+  "name": "apollo-federation-2-learning",
+  "version": "1.0.0",
+  "description": "A comprehensive learning project demonstrating Apollo Federation 2 directives",
+  "main": "index.js",
+  "scripts": {
+    "start:users": "cd services/users && npm start",
+    "start:products": "cd services/products && npm start",
+    "start:reviews": "cd services/reviews && npm start",
+    "start:inventory": "cd services/inventory && npm start",
+    "start:gateway": "cd gateway && npm start",
+    "install:all": "npm install && cd gateway && npm install && cd ../services/users && npm install && cd ../products && npm install && cd ../reviews && npm install && cd ../inventory && npm install",
+    "dev": "concurrently \"npm run start:users\" \"npm run start:products\" \"npm run start:reviews\" \"npm run start:inventory\" \"npm run start:gateway\""
+  },
+  "keywords": ["apollo", "federation", "graphql", "microservices"],
+  "author": "Learning Project",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^7.6.0"
+  }
+}
+
